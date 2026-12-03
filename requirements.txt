@@ -1,0 +1,8 @@
+# Winzelle International College (WIC) - Digital Clearance and Documents Request Management System
+# Python 3.10+ recommended (GitHub Codespaces default Python image works as-is)
+
+Flask>=3.0.3,<4.0
+Werkzeug>=3.0.3,<4.0
+
+# Optional: production WSGI server (Linux / Codespaces)
+gunicorn>=22.0,<24.0
